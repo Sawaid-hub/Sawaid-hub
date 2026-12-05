@@ -11,14 +11,12 @@ I work across full-stack applications, real-time collaboration, and mobile produ
 
 #### Selected work
 
-- **[Haven](https://github.com/Sawaid-hub/Haven)** — A real-estate marketplace for buying, renting, and listing homes.  
-  <sub>TypeScript · ★ 1</sub>
+- **[FS-01-Multi-Vendor-E-Commerce](https://github.com/Sawaid-hub/FS-01-Multi-Vendor-E-Commerce)** — A test-mode multi-vendor marketplace with product catalogs, carts, orders, vendor tools, admin moderation, and Stripe test checkout.  
+  <sub>JavaScript</sub>
 - **[FS-02-Real-Time-Collaborative-Workspace](https://github.com/Sawaid-hub/FS-02-Real-Time-Collaborative-Workspace)** — A shared document workspace with real-time editing, presence, and comments.  
   <sub>TypeScript</sub>
 - **[safenetic_app](https://github.com/Sawaid-hub/safenetic_app)** — A Flutter safety app for SOS alerts, trusted guardians, location sharing, and on-device detection.  
   <sub>Dart</sub>
-- **[phonebox](https://github.com/Sawaid-hub/phonebox)** — Turn an old Android phone into a local desk panel for Windows, Linux and macOS. 55 widgets, Smart Stack, AI quotas and sessions, media controls, USB or paired Wi-Fi.  
-  <sub>C#</sub>
 
 #### Stack
 
